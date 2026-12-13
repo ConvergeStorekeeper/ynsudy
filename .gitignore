@@ -1,0 +1,27 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+node_modules/
+dist/
+*.tsbuildinfo
+coverage/
+
+# Credentials never leave your machine.
+.env
+.env.*
+!.env.example
+*.session.json
+session*.json
+
+# These carry keys or sessions: Chrome's "Pack extension" writes a signing key (*.pem)
+# next to the packed extension (*.crx, *.zip), and a DevTools HAR capture holds every
+# cookie the browser sent.
+*.pem
+*.crx
+*.zip
+*.har
+
+# Browser profiles used by the Playwright transport.
+.browser-profile/
+browser-profile/
+
+.DS_Store
+Thumbs.db
